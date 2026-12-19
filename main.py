@@ -40,7 +40,6 @@ app = FastAPI(
     ),
 )
 
-# ADD THIS IMMEDIATELY BELOW
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
@@ -51,7 +50,6 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
 
 # ============================================================
 # 3. LOAD MODEL AND CLASS NAMES
