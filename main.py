@@ -13,7 +13,7 @@ import tensorflow as tf
 
 from PIL import Image, ImageOps, UnidentifiedImageError
 from fastapi import FastAPI, File, HTTPException, UploadFile
-
+from fastapi.middleware.cors import CORSMiddleware
 # ============================================================
 # 1. PROJECT PATHS
 # ============================================================
@@ -38,7 +38,18 @@ app = FastAPI(
         "MobileNetV2 multiclass plant disease "
         "image-classification API (23 classes)."
     ),
-    version="1.0.0",
+)
+
+# ADD THIS IMMEDIATELY BELOW
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "https://chukskalu-plant-disease-detection.static.hf.space",
+        "https://huggingface.co",
+    ],
+    allow_credentials=False,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 
