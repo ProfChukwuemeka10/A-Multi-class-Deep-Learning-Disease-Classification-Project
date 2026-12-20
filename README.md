@@ -4,7 +4,7 @@ An end-to-end deep-learning project for classifying plant leaf images into **23 
 
 ## 🚀 Live application
 
-**Try the application:**  
+**Application URL:**  
 https://chukskalu-plant-disease-detection.static.hf.space/index.html
 
 The web application accepts a plant-leaf image and returns:
